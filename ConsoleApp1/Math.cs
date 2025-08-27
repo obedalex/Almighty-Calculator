@@ -33,22 +33,29 @@ namespace Mth
                     }
                     else
                     {
-                        Console.WriteLine(num1 / num2);
+                        Console.WriteLine($"The division of {num1} and {num2} is {num1 / num2}");
                     }
                     break;
                 case multiply:
-                    Console.WriteLine(num1 * num2);
+                 Console.WriteLine($"The product of {num1} and {num2} is {num1 * num2}");
                     break;
                 case add:
-                    Console.WriteLine(num1 + num2);
+                 Console.WriteLine($"The sum of {num1} and {num2} is {num1 + num2}");
                     break;
                 case subtract:
-                    Console.WriteLine(num1 - num2);
+                 Console.WriteLine($"The difference of {num1} and {num2} is {num1 - num2}");
                     break;
                 // REMOVED: Invalid case statement with variables - division by zero check moved to divide case
                 default:
-                    Console.WriteLine("Invalid operator");
+                    Console.WriteLine($"Invalid operator");
                     break;
+            }
+
+            Console.WriteLine("Do you want to play again? (y/n)");
+            char playAgain = Convert.ToChar(Console.ReadLine());
+            if (playAgain == 'y')
+            {
+                Main(args);
             }
             // CLEANED UP: Removed unreachable comment about clear functionality 
         }
